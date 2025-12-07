@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Collaboration Chat</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h1>💬 Real-Time Chat</h1>
+                <div class="user-status">
+                    <span id="status-indicator" class="status-offline"></span>
+                    <span id="username-display">Not connected</span>
+                </div>
+            </div>
+
+            <div class="chat-sidebar">
+                <h3>Online Users (<span id="user-count">0</span>)</h3>
+                <ul id="user-list" class="user-list"></ul>
+            </div>
+
+            <div class="chat-main">
+                <div id="messages-container" class="messages-container"></div>
+                <div id="typing-indicator" class="typing-indicator"></div>
+                
+                <div class="input-container">
+                    <input type="text" id="message-input" placeholder="Type a message..." disabled>
+                    <button id="send-button" disabled>Send</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="login-modal" class="modal">
+            <div class="modal-content">
+                <h2>Join Chat</h2>
+                <input type="text" id="username-input" placeholder="Enter your username" maxlength="20">
+                <button id="join-button">Join</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>
+
